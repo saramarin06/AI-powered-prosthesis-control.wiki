@@ -21,7 +21,7 @@ Los electrodos deben colocarse en la línea entre el acromion medial y la fosa c
 En la dirección de la línea entre el acromion y la fosa cubital.
 Esto cubre bien la actividad tanto de la cabeza larga como de la corta cuando se usan 2 electrodos en la zona central del vientre.
 
-## Triceps Braquial:
+### Triceps Braquial:
 
 <img width="327" height="325" alt="image" src="https://github.com/user-attachments/assets/83f11175-5856-4443-bb42-1b1e6e524f13" />
 
