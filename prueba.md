@@ -16,16 +16,16 @@ El participante permaneció sentado en una posición cómoda, con el brazo domin
 Se realizó la preparación de la piel en las zonas correspondientes al bíceps y tríceps braquial, limpiando el área con alcohol isopropílico y gasas estériles para eliminar residuos y reducir la impedancia eléctrica entre la piel y los electrodos (De Luca et al., 2002; Zhang et al., 2022).
 Posteriormente, se verificó la correcta colocación de los cables y el buen contacto de los electrodos con la piel antes de iniciar la adquisición de las señales.
 
-# Colocación de electrodos.
+## Colocación de electrodos.
 
 Se utilizaron electrodos de superficie tipo Ag/AgCl para el registro de la actividad electromiográfica de los músculos bíceps braquial y tríceps braquial del brazo dominante, con previa limpieza de la zona. 
 
 Se utilizó un electrodo de referencia (tierra) colocado en la región del olécranon del codo, una zona ósea eléctricamente neutra que permite reducir los artefactos por movimiento y las interferencias externas (De Luca, 2002).
 
-## Biceps braquial.
+### Biceps braquial.
 Para el músculo bíceps braquial, los electrodos se colocaron sobre la porción media del vientre muscular según las recomendaciones del proyecto SENIAM (Hermens et al., 2000). Alineados con la dirección de las fibras, aproximadamente a dos tercios de la distancia entre el pliegue del codo y el proceso acromial del hombro.
 
-## Tríceps braquial.
+### Tríceps braquial.
 
 Para el músculo tríceps braquial, los electrodos se situaron en la cabeza lateral del músculo, en la parte posterior del brazo, también alineados con las fibras musculares aproximadamente 2 cm entre sí.
 
