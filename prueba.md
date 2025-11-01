@@ -3,12 +3,15 @@
 Registrar y analizar señales electromiográficas de los músculos bíceps y tríceps braquial durante ciclos de contracción y relajación, con el fin de desarrollar un modelo de control mioeléctrico que permita accionar una prótesis de miembro superior.
 Materiales y equipos.
 
+# Materiales y equipo.
+
 Para la adquisición de las señales electromiográficas se utilizaron los siguientes materiales y equipos:
-•	Sistema de adquisición PowerLab: empleado para registrar y visualizar las señales electromiográficas en tiempo real.
-•	Software LabChart: utilizado para la visualización, procesamiento y análisis de las señales EMG obtenidas.
-•	Electrodos de superficie Ag/AgCl: colocados sobre los músculos bíceps y tríceps braquial para captar la actividad eléctrica generada durante las contracciones.
-•	Cables de conexión: para la transmisión de la señal desde los electrodos hasta el sistema PowerLab.
-•	Alcohol isopropílico y gasas: usados para limpiar la piel y reducir la impedancia eléctrica antes de la colocación de los electrodos.
+
+* Sistema de adquisición PowerLab: empleado para registrar y visualizar las señales electromiográficas en tiempo real.
+* Software LabChart: utilizado para la visualización, procesamiento y análisis de las señales EMG obtenidas.
+* Electrodos de superficie Ag/AgCl: colocados sobre los músculos bíceps y tríceps braquial para captar la actividad eléctrica generada durante las contracciones.
+* Cables de conexión: para la transmisión de la señal desde los electrodos hasta el sistema PowerLab.
+* Alcohol isopropílico y gasas: usados para limpiar la piel y reducir la impedancia eléctrica antes de la colocación de los electrodos.
 
 # Preparación del sujeto.
 
@@ -39,8 +42,10 @@ Finalmente, se verificó la correcta adherencia de los electrodos y la estabilid
 # Configuración de adquisición.
 
 La adquisición de las señales electromiográficas se realizó utilizando el sistema PowerLab conectado al software LabChart 8, configurado para registrar en dos canales independientes:
-•	Canal 1: músculo bíceps braquial.
-•	Canal 2: músculo tríceps braquial.
+
+* Canal 1: músculo bíceps braquial.
+* Canal 2: músculo tríceps braquial.
+
 Las señales fueron adquiridas en crudo para conservar toda la información original de la señal electromiográfica. La frecuencia de muestreo se estableció en 2000 Hz conforme a las recomendaciones metodológicas para capturar la señal electromiográfica con suficiente resolución temporal (Merletti et al., 2019). garantizando una adecuada resolución temporal para el análisis posterior de los potenciales eléctricos.
 La escala de visualización de ambos canales se ajustó a 1 mV. Durante el registro, se evitó el contacto del participante con superficies metálicas o el suelo para prevenir interferencias eléctricas, y se supervisó la estabilidad del trazo en tiempo real.
 
