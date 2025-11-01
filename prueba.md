@@ -25,6 +25,9 @@ Se utilizó un electrodo de referencia (tierra) colocado en la región del oléc
 ### Biceps braquial.
 Para el músculo bíceps braquial, los electrodos se colocaron sobre la porción media del vientre muscular según las recomendaciones del proyecto SENIAM (Hermens et al., 2000). Alineados con la dirección de las fibras, aproximadamente a dos tercios de la distancia entre el pliegue del codo y el proceso acromial del hombro.
 
+<img width="390" height="393" alt="image" src="https://github.com/user-attachments/assets/6ef2e703-035a-41d8-90ca-6e1ab1ba7c8f" />
+
+
 ### Tríceps braquial.
 
 Para el músculo tríceps braquial, los electrodos se situaron en la cabeza lateral del músculo, en la parte posterior del brazo, también alineados con las fibras musculares aproximadamente 2 cm entre sí.
