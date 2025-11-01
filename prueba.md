@@ -32,6 +32,8 @@ Para el músculo bíceps braquial, los electrodos se colocaron sobre la porción
 
 Para el músculo tríceps braquial, los electrodos se situaron en la cabeza lateral del músculo, en la parte posterior del brazo, también alineados con las fibras musculares aproximadamente 2 cm entre sí.
 
+<img width="327" height="325" alt="image" src="https://github.com/user-attachments/assets/83f11175-5856-4443-bb42-1b1e6e524f13" />
+
 Finalmente, se verificó la correcta adherencia de los electrodos y la estabilidad de la señal en el software LabChart 8.
 
 # Configuración de adquisición.
